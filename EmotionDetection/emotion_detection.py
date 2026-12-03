@@ -20,4 +20,4 @@ def emotion_detector(text_to_analyze):
         emotions = None
 
     return emotions
-  
+
