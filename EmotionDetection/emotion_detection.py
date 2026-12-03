@@ -16,7 +16,10 @@ def emotion_detector(text_to_analyze):
     elif response.status_code == 500:
         emotions = None
     
-    else
+    elif text_to_analyze == None:
+        emotions = None
+
+    else:
         emotions = None
 
     return emotions
