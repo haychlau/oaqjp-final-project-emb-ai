@@ -11,6 +11,9 @@ def emot_detector():
     if response == None:
         return 'Invalid text! Please try again!'
 
+    elif text_to_analyze == None:
+        return 'Invalid text! Please try again!'
+    
     else:
         dominant = response['dominant_emotion']
         response.pop('dominant_emotion')
